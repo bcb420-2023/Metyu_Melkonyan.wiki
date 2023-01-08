@@ -7,5 +7,5 @@ Email:metyu.melkonyan@mail.utoronto.ca
 
 ## Journal
 ***
-[R_basics](https://github.com/bcb420-2023/R_basics)<br>
+[R_basics](https://github.com/bcb420-2023/R_basics)
 [Bioinfo_Basics](https://github.com/bcb420-2023/Bioinfo_Basics)
