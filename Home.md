@@ -3,14 +3,14 @@
 * Metyu Melkonyan
 * CSB-Specialist
 * Email: metyu.melkonyan@mail.utoronto.ca
-##### Table of Contents  
+## Table of Contents  
 [Headers](#headers)  
 [Emphasis](#emphasis)  
   
 <a name="headers"/>
 
 
-# Journal
+### Journal
  
 
 
