@@ -13,7 +13,7 @@
 <br>[Insights]()
  
 # Assignments
-[Assignment 1](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Assignment1)
+[Assignment 1](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Assignment-1)
 <br>[Assignment 2]()
 <br>[Assignment 3]()
 
