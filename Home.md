@@ -7,7 +7,7 @@
 ***
 
 ## Journal
-[Account Set up]()
+[Account Set up](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Set-up)
 
 [Revising prep material]()
  
