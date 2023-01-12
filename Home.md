@@ -18,4 +18,4 @@
 <br>[Assignment 3](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Assignment-3)
 
 
-# Insights
+## [Insights](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Insights)
