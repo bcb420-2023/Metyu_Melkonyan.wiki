@@ -11,7 +11,8 @@
 
 [Revising prep material]()
  
-
+##Assignments
+[Assignment 1]()
 
 
 ## Insights
