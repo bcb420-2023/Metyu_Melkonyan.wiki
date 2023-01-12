@@ -13,8 +13,5 @@
 * [https://hub.docker.com/repository/docker/risserlin/bcb420-base-image](https://hub.docker.com/repository/docker/risserlin/bcb420-base-image)
 * [https://bcb420-2023.github.io/General_course_prep/journal.html](https://bcb420-2023.github.io/General_course_prep/journal.html)
 
-#### Notes
-I have had problems with Rstudio due to my M1 Macbook, further clarifications on solutions will be provided
-<br> The Docker was set up on Windows 10 Home. No problems occured so far. M1 laptop will be used for noting R projects.
 
 
