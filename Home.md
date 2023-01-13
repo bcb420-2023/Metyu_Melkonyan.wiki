@@ -10,7 +10,7 @@
 [Account Set up](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Set-up)
 <br>[General Course Prep](https://bcb420-2023.github.io/General_course_prep/)
 <br>[R preparatory]() 
-<br>[Insights]()
+<br>[Insights](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Insights)
  
 # Assignments
 [Assignment 1](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Assignment-1)
@@ -18,4 +18,3 @@
 <br>[Assignment 3](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Assignment-3)
 
 
-## [Insights](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Insights)
