@@ -6,8 +6,14 @@
 2. Student wiki was created 
 3. Wiki was designed for appropriateness
 4. Docker installation completed
+<br>`$ docker --version`
+<br> `Docker version 20.10.21, build baeda1f`
 5. Docker container winter 2023 was used
+* Docker file of `FROM risserlin/bcb420-base-image`
+* `docker run --rm -p 8787:8787 -e PASSWORD=password rocker/rstudio`
+* `rocker/rstudio           latest    2e736c1e5b90   3 weeks ago   1.8GB`
 6. Image created
+7. Documented my progress on Github Wiki
 ## Purposa
 1. Learning more abour writing in Markdown
 2. Downloading Docker and installing into my both PC and my M1 Macbook
