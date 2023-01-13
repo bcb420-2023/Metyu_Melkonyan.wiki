@@ -12,7 +12,7 @@
 * Docker file of `FROM risserlin/bcb420-base-image`
 * `docker run --rm -p 8787:8787 -e PASSWORD=password rocker/rstudio`
 * `rocker/rstudio           latest    2e736c1e5b90   3 weeks ago   1.8GB`
-6. Image created
+6. Localhost:8787 navigate on the web browser. Rstudio credentials entered and a newRscript was saved on the home directory on the server
 7. Documented my progress on Github Wiki
 ## Purposa
 1. Learning more abour writing in Markdown
