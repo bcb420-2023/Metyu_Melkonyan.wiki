@@ -8,7 +8,7 @@
 
 # Journal
 [Account Set up](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Set-up)
-<br> [Homeworks]()
+<br> [Homeworks](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Homeworks)
 <br>[General Course Prep](https://bcb420-2023.github.io/General_course_prep/)
 <br>[R preparatory]() 
 <br>[Insights](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Insights)
