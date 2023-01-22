@@ -1,7 +1,7 @@
 # About Me
 
 * Metyu Melkonyan
-* Fourth-year CSB-Specialist 
+* Fourth-year CSB-Specialist student
 * Email: metyu.melkonyan@mail.utoronto.ca
 
 ***
@@ -10,7 +10,7 @@
 [Account Set up](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Set-up)
 <br> [Homeworks](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Homeworks)
 <br>[General Course Prep](https://bcb420-2023.github.io/General_course_prep/)
-<br>[R preparatory]() 
+<br>[R preparatory](https://bcb420-2023.github.io/R_basics/) 
 <br>[Insights](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Insights)
  
 # Assignments
