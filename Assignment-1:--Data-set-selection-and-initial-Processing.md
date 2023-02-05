@@ -4,7 +4,7 @@
 * To get familiarize with the RNA expression dataset
 ## Duration
 Time estimated : 2 hours
-Time took: 3 hours
+<br>Time took: 3 hours
 ## Duration
 Micro Array explanation: Using a prope and hybdidization. Later image analysis allows for expression measurement. chip. The illunation method is sued for measure the fleurescent.
 
