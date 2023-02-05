@@ -14,7 +14,7 @@
 <br>[Insights](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Insights)
  
 # Assignments
-[Assignment 1](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Assignment-1)
+[Assignment 1](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Assignment-1:-Finding-Expression-Data)
 <br>[Assignment 2](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Assignment-2)
 <br>[Assignment 3](https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Assignment-3)
 
