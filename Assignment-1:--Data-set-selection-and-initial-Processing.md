@@ -22,3 +22,12 @@ We are using Bulk RNA seq for this assignment because it has a small size and us
 ## Conclusion
 * The template code was structured based on the query search
 * The potential data set for GSE164730 is used  and found
+
+# Part 2 Normalization & Data Cleaning.
+## Objective
+* To clean the gene expression dataset 
+* To normalize the expression values
+## Duration
+Time Estimated 3 hours Time takne: Currently halfway through 1 hour taken
+
+## Conclusion
