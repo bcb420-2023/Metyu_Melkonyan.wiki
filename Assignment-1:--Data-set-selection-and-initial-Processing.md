@@ -17,15 +17,73 @@ RNA seq:
 * Bioinformatics: Differential expression analysis, variant alling analysis, annotation, novel transcription discover and RNA editing via using different computational methods.
 
 Bulk RNASeq:
-We are using Bulk RNA seq for this assignment because it has a small size and using HTSeq raw count which faciliates the normalization process
-
+* We are using Bulk RNA seq for this assignment because it has a small size and using HTSeq raw count which faciliates the normalization process
+*The GEO database is used to retrieve the gene expression data along with GEOmetadb has been used.
+*SQLite has been used to retrieve information from the GEOmetadatabase
 ## Conclusion
 * The template code was structured based on the query search
 * The potential data set for GSE164730 is used  and found
 
+
+
+<br>
+The expression dataset is retrieved from GEO metadatabase. The following portion until the data processing is only for expression data finding
+
+```
+if(!file.exists('GEOmetadb.sqlite')) 
+  GEOmetadb::getSQLiteFile()
+```
+<br>
+Setting up the tables and connect of the metadb. The connection is established with the databases
+
+```
+con <- DBI::dbConnect(RSQLite::SQLite(),'GEOmetadb.sqlite')
+```
+<br>
+For better visualization conenction has been shown as a table
+
+```
+Geo_tables <- DBI::dbListTables(con)
+Geo_tables
+```
+<br>
+Retrieving the information about the metadata
+
+```
+results <- DBI::dbGetQuery(con,'select * from gpl limit 5')
+knitr::kable(head(results[,1:10]), format = "html")
+
+```
+<br>
+The following query was used as a template for the expression data finding
+
+```
+sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
+" gse.submission_date,",
+" gse.supplementary_file",
+"FROM",
+" gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
+" JOIN gpl ON gse_gpl.gpl=gpl.gpl",
+"WHERE",
+" gse.submission_date > '2014-01-01' AND",
+" gse.title LIKE '%Cancer%' AND", 
+" gpl.organism LIKE '%Homo sapiens%' AND",
+" gpl.technology LIKE '%High-throughput sequencing%' ",
+" ORDER BY gse.submission_date DESC",sep=" ")
+```
+
+<br>
+The search results from the query can be obtained from the following command
+
+```
+result_query <- DBI::dbGetQuery(con,sql)
+```
+<br>
+
+
 # Part 2 Normalization & Data Cleaning.
 ## Objective
-* To clean the gene expression dataset 
+* To clean the gene expression dataset of [GSE131222](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131222)
 * To normalize the expression values
 ## Duration
 Time Estimated 3 hours Time takne: Currently halfway through 1 hour taken
