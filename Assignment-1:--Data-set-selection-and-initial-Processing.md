@@ -29,5 +29,19 @@ We are using Bulk RNA seq for this assignment because it has a small size and us
 * To normalize the expression values
 ## Duration
 Time Estimated 3 hours Time takne: Currently halfway through 1 hour taken
-
 ## Conclusion
+* Different data sets were cleaned 
+* Replicated gene expression rows were elimianted
+* Normalized used to see the difference between unreplicated and replicated values.
+# Part 3 Interpretation  of The Expression data
+## Objectives
+* To interpret data and have an understanding of what the actual case study is conducting
+* Use HUGO symbols provided by the dataset to sort and map the indentifiers
+* Prevent any inconsistencies within data that can be generated via HUGO symbol covnersion
+* Find the difference between normalized and the converted data
+## Duration
+Time estimate 4 hours Time Taken: 8 hours
+## Conclusion
+* The data has been mapped with the correct identifier with normalized values
+* Normalized and clean data has been visualzied using different plots
+* The divergence and variance have been shown and calculated
