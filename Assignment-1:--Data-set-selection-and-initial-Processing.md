@@ -86,7 +86,7 @@ result_query <- DBI::dbGetQuery(con,sql)
 * To clean the gene expression dataset of [GSE131222](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131222)
 * To normalize the expression values
 ## Duration
-Time Estimated 3 hours Time takne: Currently halfway through 1 hour taken
+Time Estimated 3 hours Time taken: 5 hours
 ## Conclusion
 * Different data sets were cleaned 
 * Replicated gene expression rows were elimianted
