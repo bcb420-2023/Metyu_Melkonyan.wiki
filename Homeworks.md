@@ -29,6 +29,14 @@ Homework allowed me to build an image run it as a container  and also I learnt h
 I had problems loading my repo to github that's why I had to pass the deadline. Sorry for the inconvenience
 
 # Homework Assignment (Journal entry) - Annotation sources
+## Objectives 
+* Finding an annotation source through webs earching and literature review.
+<br>
+## Questions
+1. What sort of data is it? What sort of information does it offer us?
+
+
+
 # Homework Assignment (Journal entry) - G:Profiler
 # Homework Assignment (Journal entry) - GSEA
 
