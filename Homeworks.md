@@ -51,7 +51,7 @@ Yes it has been updated regularly. The last update was on February 10 2023.
 
 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 
-The Dataset can be found  [Here](https://www.oncokb.org/) Also, [API](https://api.oncokb.org/)
+The Dataset can be found  [Here](https://www.oncokb.org/cancerGenes) Also, [API](https://api.oncokb.org/)
 
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 
