@@ -86,11 +86,11 @@ Estimated time: ~ 1 hour | Time Taken: 1.5 hours
 * 2. 217 out of 330 query genes belongs to the geneset
 * 3. 88 out of 289 query genes belongs to the geneset
 
-4.Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results? <br> 
-By limiting to 5 to 200 results ;top hits for Wikipathways changed to WP3945, for the Reactome it changed to REAC:R-HSA-198933, for the Go biological pathways it changed to GO:0019882.
+4.Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results? 
+<br> By limiting to 5 to 200 results ;top hits for Wikipathways changed to WP3945, for the Reactome it changed to REAC:R-HSA-198933, for the Go biological pathways it changed to GO:0019882.
 
-5.Which of the 4 ovarian cancer expression subtypes do you think this list represents? <br>
-The three data sources is more assocaited with the immunological gene assocaitions with the ovarian cancer. I do feel there ismuch in detail about immune cell signalling inforamtion. I do feel this dataset is usefull for immune cell effect or lymphoid cancer assocaiton with the ovarion cancer expression subtypes. Most of pathways are assocaited with immune cell functions, immune cell signalling or different concepts related to the immune system. I do feel gene ontoloy is more related to the immune cell role and function.Reactome and wikipathwyas are more related to the chain enzymatic reaction of these immune cells.
+5.Which of the 4 ovarian cancer expression subtypes do you think this list represents? 
+<br> The three data sources is more assocaited with the immunological gene assocaitions with the ovarian cancer. I do feel there ismuch in detail about immune cell signalling inforamtion. I do feel this dataset is usefull for immune cell effect or lymphoid cancer assocaiton with the ovarion cancer expression subtypes. Most of pathways are assocaited with immune cell functions, immune cell signalling or different concepts related to the immune system. I do feel gene ontoloy is more related to the immune cell role and function.Reactome and wikipathwyas are more related to the chain enzymatic reaction of these immune cells.
 
 6.Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it G-profiler?
 
