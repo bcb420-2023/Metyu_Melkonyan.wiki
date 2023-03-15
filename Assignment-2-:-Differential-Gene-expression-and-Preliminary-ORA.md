@@ -26,7 +26,7 @@ Time took: ~8 hours
 
 # Duration
 Time estimated: ~4 hours <br>
-Time took: ~6 hours
+Time took: ~8 hours
 
 # Conclusion
 * The fold change after Dox treatment is always almost higher than the empty vector (EV)
