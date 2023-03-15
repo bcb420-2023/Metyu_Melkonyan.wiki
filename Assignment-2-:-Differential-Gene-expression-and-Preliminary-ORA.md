@@ -10,7 +10,7 @@ GLI2: It is a transcription factor that is closely assoicated with basal sub-typ
 EV: Empty vector containing basal cells 
 # Duration 
 Time estimated: ~5 hours <br>
-Time took: ~8 hours
+Time took: ~8 hours | Felt Like ~∞
 
 # Conclusion
 * The differential analysis of gene expression was conducted with the model created
