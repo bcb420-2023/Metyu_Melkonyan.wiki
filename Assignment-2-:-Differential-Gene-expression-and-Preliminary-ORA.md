@@ -5,9 +5,10 @@
 * Visualize the treatment type clustering among EV (emtpy vector) vs GLI2
 * Applying correction to calculate the expression fold difference between the control and the GLI2 vector containing cells
 * Justyfying SPP1 differential expression compared to other genes in the dataset
-
-GLI2: It is a transcription factor that is closely assoicated with basal sub-type switching in Pancreatic ductal adenocarcinoma (PDAC) of pancreas cells <br>
-EV: Empty vector containing basal cells 
+----
+* GLI2: It is a transcription factor that is closely assoicated with basal sub-type switching in Pancreatic ductal adenocarcinoma (PDAC) of pancreas cells <br>
+* EV: Empty vector containing basal cells 
+----
 # Duration 
 Time estimated: ~5 hours <br>
 Time took: ~8 hours | Felt Like ~∞
