@@ -12,8 +12,8 @@
    * Log your progress in your journal
 
 ## Duration
-Estimated time : 1 ~ hour
-Time takne ~ 1.5 hour
+Estimated time : ~ 1  hour
+Time taken ~ 1.5 hour
 ## Procedures
 1. Creating and image with Rnotebook
 2. Image was build with  `docker build -t homework1 .`
