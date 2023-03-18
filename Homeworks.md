@@ -28,6 +28,7 @@ Homework allowed me to build an image run it as a container  and also I learnt h
 
 I had problems loading my repo to github that's why I had to pass the deadline. Sorry for the inconvenience
 
+
 # Homework Assignment (Journal entry) - Annotation sources: OncoKB
 ## Objectives 
 * Finding an annotation source through webs earching and literature review.
@@ -60,6 +61,7 @@ OncoKB annotations are available through the website. The format of the data inc
 6. What identifiers are associated with these annotations?
 
 OcoKB uses HGNC symbol as gene names. It uses ENSEMBL ID, ENSEMBL Genome Browser location, NCBI gene number and  RefSeq acession number.
+
 
 # Homework Assignment (Journal entry) - G:Profiler
 ## Objectives
@@ -95,10 +97,27 @@ Estimated time: ~ 1 hour | Time Taken: 1.5 hours
 6.Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it G-profiler?
 
 
-
-
-
 # Homework Assignment (Journal entry) - GSEA
+
+## Objectives
+* Downloading the ranked [gene list](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
+* Data retrieval from Bader's lab geneset of symbols published at 1 March 2021 [collection]() containing GOBP all pathways but no no IEA. 
+*. GSEA analysis by using GSEA [package]()
+----
+**Parameters** <br> * Maximum geneset size: 200 <br>  * Minimum geneset size: 15 <br>  * Number of permutations: 1000
+
+## Duration
+Estimated time: 1.5 | Time Taken: ~ 3 hours
+
+## Questions
+1. Explain the reasons for using each of the above parameters.
+
+2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+ * What is its pvalue, ES, NES and FDR associated with it.
+
+ * How many genes in its leading edge?
+
+ * What is the top gene associated with this geneset.
 
 
 
