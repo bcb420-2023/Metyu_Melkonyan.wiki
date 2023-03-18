@@ -101,24 +101,23 @@ Estimated time: ~ 1 hour | Time Taken: 1.5 hours
 
 ## Objectives
 * Downloading the ranked [gene list](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
-* Data retrieval from Bader's lab geneset of symbols published at 1 March 2021 [collection]() containing GOBP all pathways but no no IEA. 
-*. GSEA analysis by using GSEA [package]()
+* Data retrieval from Bader's lab geneset of symbols published at 1 March 2021 [collection](http://download.baderlab.org/EM_Genesets/March_01_2021/Human/symbol/) containing GOBP all pathways but no no IEA. 
+* GSEA analysis by using [GRE guide](https://www.gsea-msigdb.org/gsea/index.jsp)
 ----
 **Parameters** <br> * Maximum geneset size: 200 <br>  * Minimum geneset size: 15 <br>  * Number of permutations: 1000
 
 ## Duration
-Estimated time: 1.5 | Time Taken: ~ 3 hours
+Estimated time: 1.5 | Time Taken: ~ 2 hours
 
 ## Questions
 1. Explain the reasons for using each of the above parameters.
 
+For larger datasets and smaller data sets the GSEA can be less accurate. I am using 200 and 15 to narrow my scope for gene enrichment search.The search results lower than 15 might be not well annotated. Gene set permutation is set to 1000. This value allows for shorter running time and allows for more specifity of the analysis results we have.
+
 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
- * What is its pvalue, ES, NES and FDR associated with it.
-
- * How many genes in its leading edge?
-
- * What is the top gene associated with this geneset.
-
+<br>
+ For Mesenchymal sub type:The top gene set returned is HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION. The ES is 0.86, NES is 2.57 and FDR q-val is 0.0 The leading edge size is 145 genes The top genes is FBN1 4th rank in the genes list. <br>
+ <br> For Immunoreactive subtype: The top geneset is HALLMARK_INTERFERON_ALPHA_RESPONSE with ES value of -0.86, NES value of -2.90, FDR q-val value of 0.0. The PROCR is the top gene with 1960 th rank on the geneset
 
 
 ## Reference List for the Homeworks
