@@ -132,6 +132,19 @@ For Immunoreactive subtype: The top geneset is HALLMARK_INTERFERON_ALPHA_RESPONS
 
 ## Reference List for the Homeworks
 
+* https://rmarkdown.rstudio.com/articles_intro.html
+
+* Chakravarty D, Gao J, Phillips S, Kundra R, Zhang H, Wang J, Rudolph JE, Yaeger R, Soumerai T, Nissan MH, et al. 2017. OncoKB: A precision oncology knowledge base. JCO Precis Oncol.(1):1–16. doi:10.1200/po.17.00011. http://dx.doi.org/10.1200/po.17.00011.
+
+* Gene Ontology Consortium. 2015. Gene Ontology Consortium: going forward. Nucleic Acids Res. 43(Database issue):D1049-56. doi:10.1093/nar/gku1179. http://dx.doi.org/10.1093/nar/gku1179.
+
+* Reimand J, Kull M, Peterson H, Hansen J, Vilo J. 2007. g:Profiler—a web-based toolset for functional profiling of gene lists from large-scale experiments. Nucleic Acids Res. 35(suppl_2):W193–W200. doi:10.1093/nar/gkm226. http://dx.doi.org/10.1093/nar/gkm226.
+
+* Srivastav P. A docker tutorial for beginners. A Docker Tutorial for Beginners. [accessed 2023 Mar 19]. https://docker-curriculum.com/.
+
+* Subramanian A, Tamayo P, Mootha VK, Mukherjee S, Ebert BL, Gillette MA, Paulovich A, Pomeroy SL, Golub TR, Lander ES, et al. 2005. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A. 102(43):15545–15550. doi:10.1073/pnas.0506580102. http://dx.doi.org/10.1073/pnas.0506580102.
+
+* Home - Bader lab @ the University of Toronto. Baderlab.org. [accessed 2023 Mar 19]. https://baderlab.org/.
 
 
 
