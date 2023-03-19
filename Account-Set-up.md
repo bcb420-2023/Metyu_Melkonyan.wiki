@@ -8,7 +8,7 @@
 4. Install Docker from [https://www.docker.com/products/docker-desktop/](https://www.docker.com/products/docker-desktop/)
 5. Get familiarize with both bash and Powershell command line queries
 ## Duration
-Estimated time ~ 1
+Estimated time ~ 1 hour |
 Time Taken ~ 1 hour and 30 minutes
 <br> Started Date: 2023-01-07
 <br> End Date: 2023-01-10
