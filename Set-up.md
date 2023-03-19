@@ -5,7 +5,8 @@
 1. Learning more abour writing in Markdown
 2. Downloading Docker and installing into my both PC and my M1 Macbook
 3. Creating a new iamge from BCB420 container
-
+4. Install Docker from [https://www.docker.com/products/docker-desktop/](https://www.docker.com/products/docker-desktop/)
+5. Get familiarize with both bash and Powershell command line queries
 ## Duration
 Estimated time ~ 1
 Time Taken ~ 1 hour and 30 minutes
@@ -30,10 +31,12 @@ End Date: 2023-01-10
 1. I was able to install Docker on both my laptop and my PC
 2. Rstudio server is working on PC but not M1 Macbook
 3. I created a container and run it with BCB420 files generated
+4. Using both powershell and Docker console problem solved
 
 ## Reference
 * [https://hub.docker.com/repository/docker/risserlin/bcb420-base-image](https://hub.docker.com/repository/docker/risserlin/bcb420-base-image)
 * [https://bcb420-2023.github.io/General_course_prep/journal.html](https://bcb420-2023.github.io/General_course_prep/journal.html)
-
+* [https://q.utoronto.ca/courses/294979/files/24086816?module_item_id=4315655](https://q.utoronto.ca/courses/294979/files/24086816?module_item_id=4315655)
+* [https://docker-curriculum.com/](https://docker-curriculum.com/)
 
 
