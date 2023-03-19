@@ -4,8 +4,10 @@
 * To get familiarize with the RNA expression dataset
 ## Duration
 Time estimated : 2 hours
-<br>Time took: 3 hours
-<br>
+<br> Time took: 3 hours
+<br> Date started: 2023-02-02  
+Completed: 2023-02-02
+
 Micro Array explanation: Using a prope and hybdidization. Later image analysis allows for expression measurement. chip. The illunation method is sued for measure the fleurescent.
 
 RNA seq: 
@@ -87,6 +89,8 @@ result_query <- DBI::dbGetQuery(con,sql)
 * To normalize the expression values
 ## Duration
 Time Estimated 3 hours Time taken: 5 hours
+<br> Date started: 2023-02-08
+Completed: 2023-02-12
 ## Conclusion
 * Different data sets were cleaned 
 * Replicated gene expression rows were elimianted
@@ -99,6 +103,7 @@ Time Estimated 3 hours Time taken: 5 hours
 * Find the difference between normalized and the converted data
 ## Duration
 Time estimate 4 hours Time Taken: 8 hours
+<br> Completed: around the same time of the submission
 ## Conclusion
 * The data has been mapped with the correct identifier with normalized values
 * Normalized and clean data has been visualzied using different plots
