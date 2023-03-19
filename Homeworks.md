@@ -3,22 +3,21 @@
 * Create your own Docker image built from the course base docker image
 * Add additional libraries to the image:
 * Create a container with your Docker image
-* Use your image to create a basic RNotebook that does the following 
+* Use your image to create a basic R Notebook that does the following 
    * Create a 5 by 10 matrix of random integers
    * Define column names as cond1, cond2, cond3, cond4, cond5, ctrl1, ctrl2, ctrl3, ctrl4, ctrl5
    * Define row names as gene1, gene2, gene3 ...
    * Compute the fold change for each gene.
-   * Push your Docker file and your basic RNotebook to your github repo
+   * Push your Docker file and your basic R Notebook to your github repo
    * Log your progress in your journal
 
 ## Duration
-Estimated time : ~ 1  hour
-Time taken ~ 1.5 hour
+Estimated time : ~ 1  hour | Time taken ~ 1.5 hours
 ## Procedures
 1. Creating and image with R Notebook
 2. Image was build with  `docker build -t homework1 .`
 3. Ran the container with `docker run -e PASSWORD=secretroom -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image`
-4. Created Rnotebook on the local Rstudio server
+4. Created R Notebook on the local Rstudio server
 
 ## Conclusion
 * I got more familiarized with using different package types of Docker such as arm64
@@ -29,34 +28,34 @@ Time taken ~ 1.5 hour
 * Docker image was wrapped with a container sucessfully
 * The script in the docker file allowed to download the required packages of DESeq2.
 ### Notes
-
-I had problems loading my repo to github that's why I had to pass the deadline. Sorry for the inconvenience
-
+* I had problems loading my repo to github that's why I had to pass the deadline. Sorry for the inconvenience.
+* The Github Desktop application did not allow me to push my original code to the repository.
 
 # Homework Assignment (Journal entry) - Annotation sources: OncoKB
 ## Objectives 
 * Finding an annotation source through webs earching and literature review.
+* Analyzing the database based on it's publication date, authors as well as information database contains.
 
 ## Duration
-Estimated time: 2 ~ hour | Time taken: ~ 2.5 hour
+Estimated time: ~ 2 hours | Time taken: ~ 2.5 hours
 
 ## Questions
 
 1. What sort of data is it? What sort of information does it offer us?
 
-[OncoKB](https://www.oncokb.org/) is a standardized curated cancer annotation resource for oncogenic effect and treatment implications. It has been developed by Memorial Sloan Kettering Cancer Center (MSK). OncoKB database. I will be using this information to better annotate different oncogene function as well as their role in Pancreas Cancer. Functional prediction and tumour initiaton and progression about soamtic mutations  are the main points that I will be seeking from this database. This comprehensive annotations source allows me to also navigate through cBioPortal, COSMIC(Catalogue of Somatic Mutations in Cancer) An API has been developed and it offers a web-based tool thriugh which I am able to navigate
+[OncoKB](https://www.oncokb.org/) is a standardized curated cancer annotation resource for oncogenic effect and treatment implications. It has been developed by Memorial Sloan Kettering Cancer Center (MSK). OncoKB database. I will be using this information to better annotate different oncogene function as well as their role in Pancreas Cancer. Functional prediction and tumour initiaton and progression about soamtic mutations  are the main points that I will be seeking from this database. This comprehensive annotations source allows me to also navigate through cBioPortal, COSMIC(Catalogue of Somatic Mutations in Cancer). An API has been developed and it offers a web-based tool thriugh which I am able to navigate.
 
 2. When and where was it published? Was it published?
 
-It was published on May 20 2016 by [Chakravarty et al. (2016)](https://ascopubs.org/doi/abs/10.1200/JCO.2016.34.15_suppl.11583)It was published in the JCO Clinical Cancer Informatics.such as MK Several other papers were published indicating its usage such as [MSK](https://aacrjournals.org/cancerres/article/82/12_Supplement/1189/701598)  and [others](https://ashpublications.org/blood/article/134/Supplement_1/2148/428130/Annotation-of-Somatic-Genomic-Variants-in) There are other tools that uses OncoKB such as [Genome Nexus(https://pubmed.ncbi.nlm.nih.gov/35148171/)
+It was published on May 20 2016 by [Chakravarty et al. (2016)](https://ascopubs.org/doi/abs/10.1200/JCO.2016.34.15_suppl.11583). It was published in the JCO Clinical Cancer Informatics such as MK Several other papers were published indicating its usage such as [MSK](https://aacrjournals.org/cancerres/article/82/12_Supplement/1189/701598) and [others(https://ashpublications.org/blood/article/134/Supplement_1/2148/428130/Annotation-of-Somatic-Genomic-Variants-in). There are other tools that uses OncoKB such as [Genome Nexus(https://pubmed.ncbi.nlm.nih.gov/35148171/).
 
 3. Is this annotation set updated regularly or is it a static source?
 
 Yes it has been updated regularly. The last update was on February 10 2023. 
 
-4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+4. Where can I find this data? (link to the download web address or  site or publication where it can be found)
 
-The Cancer gene list can be found [Here](https://www.oncokb.org/cancerGenes) The github page for the [gene-annotator](https://github.com/oncokb/oncokb-annotator)
+The Cancer gene list can be found [Here](https://www.oncokb.org/cancerGenes). The github page for the [gene-annotator](https://github.com/oncokb/oncokb-annotator).
 
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 
@@ -75,7 +74,7 @@ OcoKB uses HGNC symbol as gene names. It uses ENSEMBL ID, ENSEMBL Genome Browser
   **Parameters** <br> **Data sources**: Reactome, Go biologoical process, and Wiki pathways
    <br>**Multiple hypothesis testing**: Benjamini hochberg correction
 ## Duration
-Estimated time: ~ 1 hour | Time Taken: 1.5 hours
+Estimated time: ~ 1 hour | Time taken: 1.5 hours
 ## Questions
 1.What is the top term returned in each data source? <br>
 * 1. GO biological process: Immune system process, GO:0002376 <br>
@@ -116,13 +115,13 @@ Estimated time: 1.5 | Time Taken: ~ 2 hours
 ## Questions
 1. Explain the reasons for using each of the above parameters.
 
-For larger datasets and smaller data sets the GSEA can be less accurate. I am using 200 and 15 to narrow my scope for gene enrichment search.The search results lower than 15 might be not well annotated. Gene set permutation is set to 1000. This value allows for shorter running time and allows for more specifity of the analysis results we have.
+For larger datasets and smaller data sets the GSEA can be less accurate. I am using 200 and 15 to narrow my scope for gene enrichment search.The search results lower than 15 might be not well annotated. Gene set permutation is set to 1000. This value allows for shorter running time and allows for more specifity of the analysis results we have. To sum up our set of parameters allows for more specific results for both mesenchymal sub type genes as well as for immunoreactive subtype genes.
 
 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
-<br>
- For Mesenchymal sub type:The top gene set returned is HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION. The ES is 0.86, NES is 2.57 and FDR q-val is 0.0 The leading edge size is 145 genes The top genes is FBN1 4th rank in the genes list. <br>
- <br> For Immunoreactive subtype: The top geneset is HALLMARK_INTERFERON_ALPHA_RESPONSE with ES value of -0.86, NES value of -2.90, FDR q-val value of 0.0. The PROCR is the top gene with 1960 th rank on the geneset
 
+For Mesenchymal sub type:The top gene set returned is HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION. The ES is 0.86, NES is 2.57 and FDR q-val is 0.0 The leading edge size is 145 genes The top genes is FBN1 4th rank in the genes list. <br>
+
+For Immunoreactive subtype: The top geneset is HALLMARK_INTERFERON_ALPHA_RESPONSE with ES value of -0.86, NES value of -2.90, FDR q-val value of 0.0. The PROCR is the top gene with 1960 th rank on the geneset
 
 ## Reference List for the Homeworks
 
