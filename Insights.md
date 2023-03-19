@@ -4,7 +4,7 @@ The Docker was set up on Windows 10 Home. No problems occured so far. M1 laptop 
 
 # Problems Occured
 1. Hyper-V was not on Windows 10 home. Docker was not able to initiate
-2. The directory while setting docker up was set as ${PWD} at Windwos than $(pwd) at Mac
+2. The directory while setting docker up was set as "${PWD}" at Windwos than $(pwd) at Mac
 3. RAM allocation on windows caused extesnive usage of processor and computer slowness
 4. G Profile visualization not appearing on the notebook file
 5. GSEA does not work well on the MacOS
