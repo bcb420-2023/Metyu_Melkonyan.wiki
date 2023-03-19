@@ -25,7 +25,9 @@ Time taken ~ 1.5 hour
 * Homework allowed me to build an image and run it as a container. 
 * I got more familiarized myself with using R Markdown syntaxes as well as using different command line approaches to run arm64 Docker
 * Both Windows and Mac Docker platforms are integrated via using the knit tool of the R Markdown
-
+* I have sucessfully downlaoded the Docker image of BCB420
+* Docker image was wrapped with a container sucessfully
+* The script in the docker file allowed to download the required packages of DESeq2.
 ### Notes
 
 I had problems loading my repo to github that's why I had to pass the deadline. Sorry for the inconvenience
