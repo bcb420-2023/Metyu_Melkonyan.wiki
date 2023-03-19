@@ -15,14 +15,16 @@
 Estimated time : ~ 1  hour
 Time taken ~ 1.5 hour
 ## Procedures
-1. Creating and image with Rnotebook
+1. Creating and image with R Notebook
 2. Image was build with  `docker build -t homework1 .`
 3. Ran the container with `docker run -e PASSWORD=secretroom -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image`
 4. Created Rnotebook on the local Rstudio server
 
 ## Conclusion
-
-Homework allowed me to build an image run it as a container  and also I learnt how to work with an Rnotebook file as different markdown notations I have learnt.
+* I got more familiarized with using different package types of Docker such as arm64
+* Homework allowed me to build an image and run it as a container. 
+* I got more familiarized myself with using R Markdown syntaxes as well as using different command line approaches to run arm64 Docker
+* Both Widows and Mac Docker platforms are integrated via using the knit tool of the R Markdown
 
 ### Notes
 
