@@ -13,6 +13,8 @@
 
 ## Duration
 Estimated time : ~ 1  hour | Time taken ~ 1.5 hours
+<br> Date started: 2023-01-23 
+<br> Completed: 2023-01-24
 ## Procedures
 1. Creating and image with R Notebook
 2. Image was build with  `docker build -t homework1 .`
@@ -38,7 +40,8 @@ Estimated time : ~ 1  hour | Time taken ~ 1.5 hours
 
 ## Duration
 Estimated time: ~ 2 hours | Time taken: ~ 2.5 hours
-
+<br> Date started: 2023-02-28
+<br> Completed: 2023-02-28
 ## Questions
 
 1. What sort of data is it? What sort of information does it offer us?
@@ -75,6 +78,8 @@ OcoKB uses HGNC symbol as gene names. It uses ENSEMBL ID, ENSEMBL Genome Browser
    <br>**Multiple hypothesis testing**: Benjamini hochberg correction
 ## Duration
 Estimated time: ~ 1 hour | Time taken: 1.5 hours
+<br> Date started: 2023-03-07 
+<br> Completed: 2023-03-08
 ## Questions
 1.What is the top term returned in each data source? <br>
 * 1. GO biological process: Immune system process, GO:0002376 <br>
@@ -111,6 +116,8 @@ Estimated time: ~ 1 hour | Time taken: 1.5 hours
 
 ## Duration
 Estimated time: 1.5 | Time Taken: ~ 2 hours
+<br> Date started: 2023-03-17 
+<br> Completed: 2023-03-19
 
 ## Questions
 1. Explain the reasons for using each of the above parameters.
