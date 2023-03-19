@@ -12,7 +12,7 @@
 # Duration 
 Time estimated: ~5 hours <br>
 Time took: ~8 hours | Felt Like ~∞
-
+<br> Date started: 2023-03-10 ; Completed: 2023-03-12
 # Conclusion
 * The differential analysis of gene expression was conducted with the model created
 * P-value distribution allowed to strengthen the main conclusion of the paper
