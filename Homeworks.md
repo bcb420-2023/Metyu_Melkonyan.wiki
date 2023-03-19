@@ -24,7 +24,7 @@ Time taken ~ 1.5 hour
 * I got more familiarized with using different package types of Docker such as arm64
 * Homework allowed me to build an image and run it as a container. 
 * I got more familiarized myself with using R Markdown syntaxes as well as using different command line approaches to run arm64 Docker
-* Both Widows and Mac Docker platforms are integrated via using the knit tool of the R Markdown
+* Both Windows and Mac Docker platforms are integrated via using the knit tool of the R Markdown
 
 ### Notes
 
