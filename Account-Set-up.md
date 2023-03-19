@@ -10,8 +10,8 @@
 ## Duration
 Estimated time ~ 1
 Time Taken ~ 1 hour and 30 minutes
-Started Date: 2023-01-07
-End Date: 2023-01-10
+<br> Started Date: 2023-01-07
+<br> End Date: 2023-01-10
 
 ## Procedure
 1. Issue was sent to the course repository
