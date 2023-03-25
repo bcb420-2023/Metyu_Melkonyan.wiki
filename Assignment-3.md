@@ -1,5 +1,0 @@
-# Objectives
-
-# Steps Taken
-
-# Conclusion
