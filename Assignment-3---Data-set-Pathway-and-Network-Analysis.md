@@ -20,7 +20,8 @@ Data finished:
 
 The enrichment results outlines 
 
-# Part2: Visualize your Gene set Enrichment Analysis in Cytoscape
+# Part 2: Visualize your Gene set Enrichment Analysis in Cytoscape
+----
 
 # Objectives
 * Visualize the geneset by using the GSEA enrichment map visualiztion tool.
@@ -29,8 +30,53 @@ The enrichment results outlines
 
 # Duration
 Date started: 25 March 2023
-Data finished: 
+Data finished: March 27 2023
 
 # Steps Taken
 
+* Used Cytoscape for gene enrichment visualization 
+* Analyzed Reactome data and investigated reaction image
+* Annotated genes by using Reactome and GeneMania geneset Bader lab genesets
+* Analyzed nodes & edges ,visualizing publication ready figure
 # Conclusion
+
+I have concluded that there is a strong viral effect that corrleates to what the main paper authors proved that thencancerous genes are involved in mainly apoptosis and reactive oxygen species(ROS) including.
+
+# Part 3: 
+----
+
+# Objectives
+* Post analyze the geneset and understand if there is any association beteen the viral genes and p53 (Guardian of genome)
+# Duration
+Date started: 26 March 2023
+Data finished: March 27 2023
+
+# Steps Taken
+* Anlyzed and decided on p63 geneset from Bader's lab geneset results of 1 March 2023.
+
+# Conclusion
+
+The guardian of genome shows strog relationships both physically and in terms of pathway. This concludes the authors's conclusion of underestiamted viral effect and ssialic acid effect.
+
+# Reference 
+1) Adams, Christina R, Htet Htwe Htwe, Timothy Marsh, Aprilgate L Wang, Megan L Montoya, Lakshmipriya Subbaraj, Aaron D Tward, Nabeel Bardeesy, and Rushika M Perera. 2019. “Transcriptional Control of Subtype Switching Ensures Adaptation and Growth of Pancreatic Cancer.” Elife 
+8: e45313.
+
+2) Allaire, JJ, Yihui Xie, Jonathan McPherson, Javier Luraschi, Kevin Ushey, Aron Atkins, Hadley Wickham, Joe Cheng, Winston Chang, and Richard Iannone. 2021. rmarkdown: Dynamic Documents for R. https://github.com/rstudio/rmarkdown.
+3) Aloni-Grinstein, Ronit, Meital Charni-Natan, Hilla Solomon, and Varda Rotter. 2018. “P53 and the Viral Connection: Back into the Future ‡.” 
+Cancers 10 (6). https://doi.org/10.3390/cancers10060178.
+
+4) Gillespie, Marc, Bijay Jassal, Ralf Stephan, Marija Milacic, Karen Rothfels, Andrea Senff-Ribeiro, Johannes Griss, et al. 2021. “The reactome pathway knowledgebase 2022.” Nucleic Acids Research 50 (D1): D687–92. https://doi.org/10.1093/nar/gkab1028.
+
+5) Kamiza, Abram Bunya, Segun Fatumo, Mwiza Gideon Singini, Chih-Ching Yeh, and Tinashe Chikowore. 2022. “Hepatitis B Infection Is Causally  Associated with Extrahepatic Cancers: A Mendelian Randomization Study.” EBioMedicine 79 (April): 104003.
+6) Merico, Ruth AND Stueker, Daniele AND Isserlin. 2010. “Enrichment Map: A Network-Based Method for Gene-Set Enrichment Visualization and Interpretation.” PLOS ONE 5 (11): 1–12. https://doi.org/10.1371/journal.pone.0013984.
+
+7) Munkley, Jennifer, and Emma Scott. 2019. “Targeting Aberrant Sialylation to Treat Cancer.” Medicines (Basel) 6 (4).
+R Core Team. 2022. R: A Language and Environment for Statistical Computing. Vienna, Austria: R Foundation for Statistical Computing. https://www.r-project.org/.
+
+8) Shannon, Paul, Andrew Markiel, Owen Ozier, Nitin S Baliga, Jonathan T Wang, Daniel Ramage, Nada Amin, Benno Schwikowski, and Trey Ideker. 2003. “Cytoscape: A Software Environment for Integrated Models of Biomolecular Interaction Networks.” Genome Res 13 (11): 2498–2504.
+
+9) Subramanian, Aravind, Pablo Tamayo, Vamsi K. Mootha, Sayan Mukherjee, Benjamin L. Ebert, Michael A. Gillette, Amanda Paulovich, et al. 2005. “Gene Set Enrichment Analysis: A Knowledge-Based Approach for Interpreting Genome-Wide Expression Profiles.” Proceedings of the National Academy of Sciences 102 (43): 15545–50. https://doi.org/10.1073/pnas.0506580102.
+
+10) Zhou, Xiaoman, Ganglong Yang, and Feng Guan. 2020. “Biological Functions and Analytical Strategies of Sialic Acids in Tumor.” Cells 9 (2).
+Zuberi, Khalid, Max Franz, Harold Rodriguez, Jason Montojo, Christian Tannus Lopes, Gary D Bader, and Quaid Morris. 2013. “GeneMANIA Prediction Server 2013 Update.” Nucleic Acids Res 41 (Web Server issue): W115–22.
