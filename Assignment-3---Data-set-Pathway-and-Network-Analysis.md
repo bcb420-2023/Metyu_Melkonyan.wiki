@@ -1,5 +1,5 @@
 # Part 1: Non-thresholded Gene set Enrichment Analysis
------
+----
 
 # Objectives
 * To analyze C2 Reactom Geneset published 2023 by using Non-threholded gene enrichment analysis
@@ -42,7 +42,7 @@ Data finished: March 27 2023
 
 I have concluded that there is a strong viral effect that corrleates to what the main paper authors proved that thencancerous genes are involved in mainly apoptosis and reactive oxygen species(ROS) including.
 
-# Part 3: 
+# Part 3: Signature Geneset analysis: Drug Bank p53
 ----
 
 # Objectives
