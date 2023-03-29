@@ -8,7 +8,8 @@
 * Comparing thresholded analysis from Assignment 2 to the nonthresholded analysis in the Assignment 3
 # Duration
 Date started: 25 March 2023
-Data finished: 
+Data finished: 28 March 2023
+Time took: ~5 hours 
 
 # Steps Taken
 * Downloaded the geneset
@@ -30,7 +31,8 @@ The enrichment results outlines
 
 # Duration
 Date started: 25 March 2023
-Data finished: March 27 2023
+Data finished: March 28 2023
+Time took: ~8 hours 
 
 # Steps Taken
 
@@ -40,23 +42,28 @@ Data finished: March 27 2023
 * Analyzed nodes & edges ,visualizing publication ready figure
 # Conclusion
 
-I have concluded that there is a strong viral effect that corrleates to what the main paper authors proved that thencancerous genes are involved in mainly apoptosis and reactive oxygen species(ROS) including.
+I have concluded with the finding  that there is a strong viral effect that corrleates to what the main paper authors proved that thencancerous genes are involved in mainly apoptosis and reactive oxygen species(ROS) including. There is also viral oncgenic gene clustering. Most of the oncogenic genes are not associating with one another via different pathways.
 
 # Part 3: Signature Geneset analysis: Drug Bank p53
 ----
 
 # Objectives
 * Post analyze the geneset and understand if there is any association beteen the viral genes and p53 (Guardian of genome)
+* Analyze the geneset based on the conclusion the main paper's authors made
 # Duration
 Date started: 26 March 2023
-Data finished: March 27 2023
+Data finished: March 28 2023
+Time took: ~3 hours 
+
 
 # Steps Taken
-* Anlyzed and decided on p63 geneset from Bader's lab geneset results of 1 March 2023.
+* Anlyzed and decided on p53 geneset from Bader's lab geneset results of 1 March 2023
+* Analyzed gene enrichment data to see if there is interaction between p53 and viral genes
+* Analyzed the Reactome database along with GeneMania to see if the viral oncogenic genes are associated with one another
 
 # Conclusion
 
-The guardian of genome shows strog relationships both physically and in terms of pathway. This concludes the authors's conclusion of underestiamted viral effect and ssialic acid effect.
+The guardian of genome shows strog relationships both physically and in terms of pathway. This concludes the authors's conclusion of underestiamted viral effect and ssialic acid effect. Physicaly interaction is more prevalent than the other types of interactions such as pathway. 
 
 # Reference 
 1) Adams, Christina R, Htet Htwe Htwe, Timothy Marsh, Aprilgate L Wang, Megan L Montoya, Lakshmipriya Subbaraj, Aaron D Tward, Nabeel Bardeesy, and Rushika M Perera. 2019. “Transcriptional Control of Subtype Switching Ensures Adaptation and Growth of Pancreatic Cancer.” Elife 
