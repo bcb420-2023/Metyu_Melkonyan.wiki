@@ -3,12 +3,12 @@
 * Create your own Docker image built from the course base docker image
 * Add additional libraries to the image:
 * Create a container with your Docker image
-* Use your image to create a basic R Notebook that does the following 
+* Use your imagination to create a basic R Notebook that does the following 
    * Create a 5 by 10 matrix of random integers
    * Define column names as cond1, cond2, cond3, cond4, cond5, ctrl1, ctrl2, ctrl3, ctrl4, ctrl5
    * Define row names as gene1, gene2, gene3 ...
    * Compute the fold change for each gene.
-   * Push your Docker file and your basic R Notebook to your github repo
+   * Push your Docker file and your basic R Notebook to your GitHub repo
    * Log your progress in your journal
 
 ## Duration
@@ -16,8 +16,8 @@ Estimated time : ~ 1  hour | Time taken ~ 1.5 hours
 <br> Date started: 2023-01-17
 <br> Completed: 2023-01-20
 ## Procedures
-1. Creating and image with R Notebook
-2. Image was build with  `docker build -t homework1 .`
+1. Creating an image with R Notebook
+2. Image was built with  `docker build -t homework1 .`
 3. Ran the container with `docker run -e PASSWORD=secretroom -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image`
 4. Created R Notebook on the local Rstudio server
 
@@ -25,13 +25,13 @@ Estimated time : ~ 1  hour | Time taken ~ 1.5 hours
 * I got more familiarized with using different package types of Docker such as arm64
 * Homework allowed me to build an image and run it as a container. 
 * I got more familiarized myself with using R Markdown syntaxes as well as using different command line approaches to run arm64 Docker
-* Both Windows and Mac Docker platforms are integrated via using the knit tool of the R Markdown
-* I have sucessfully downlaoded the Docker image of BCB420
-* Docker image was wrapped with a container sucessfully
-* The script in the docker file allowed to download the required packages of DESeq2.
+* Both Windows and Mac Docker platforms are integrated via using the knitting tool of the R Markdown
+* I have successfully downloaded the Docker image of BCB420
+* Docker image was wrapped with a container successfully
+* The script in the docker file allowed to download of the required packages of DESeq2.
 ### Notes
-* I had problems loading my repo to github that's why I had to pass the deadline. Sorry for the inconvenience.
-* The Github Desktop application did not allow me to push my original code to the repository.
+* I had problems loading my repo to GitHub that's why I had to pass the deadline. Sorry for the inconvenience.
+* The GitHub Desktop application did not allow me to push my original code to the repository.
 
 # Homework Assignment (Journal entry) - Annotation sources: OncoKB
 ## Objectives 
