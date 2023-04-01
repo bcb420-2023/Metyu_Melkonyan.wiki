@@ -55,10 +55,12 @@ I have concluded with the finding  that there is a strong viral effect that corr
 
 # Part 3: Signature Geneset analysis: Drug Bank p53
 ----
-
 ## Objectives
 * Post analyze the geneset and understand if there is any association beteen the viral genes and p53 (Guardian of genome)
 * Analyze the geneset based on the conclusion the main paper's authors made
+
+DrugBank: Drugbank contains a lot of different datasets of genes, transcription factors or different enhancers that are assocaited with disease given responsible genes in the datasets. I chose p53 dataset to strengthen my previous hypothesis of cancerous viral genes are responsible for the pancreas cancer apoptosis. My analysis concluded that there is indeed relationship between viral cancer genes and p53 assocaited cancer pathways. 
+
 # Duration
 Date started: 26 March 2023
 Data finished: March 28 2023
@@ -72,7 +74,7 @@ Time estimated: ~3 hours | Time took: ~5 hours
 
 ## Conclusion
 
-The guardian of genome shows strog relationships both physically and in terms of pathway. This concludes the authors's conclusion of underestiamted viral effect and ssialic acid effect. Physicaly interaction is more prevalent than the other types of interactions such as pathway. 
+The guardian of genome shows strog relationships both physically and in terms of pathway. This concludes the authors's conclusion of underestiamted viral effect and ssialic acid effect. Physicaly interaction is more prevalent than the other types of interactions such as pathway. There is still research requried in this field to further elaborate the sub-type switching genes's relationship with viruses such as HIV-1 and Epstein-Barr Virus. 
 
 ## Reference 
 1) Adams, Christina R, Htet Htwe Htwe, Timothy Marsh, Aprilgate L Wang, Megan L Montoya, Lakshmipriya Subbaraj, Aaron D Tward, Nabeel Bardeesy, and Rushika M Perera. 2019. “Transcriptional Control of Subtype Switching Ensures Adaptation and Growth of Pancreatic Cancer.” Elife 
