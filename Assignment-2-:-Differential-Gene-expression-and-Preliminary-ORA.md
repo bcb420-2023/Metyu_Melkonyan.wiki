@@ -1,6 +1,6 @@
 
 # Part 1: Differential Gene Expression Analysis
-# Objectives 
+## Objectives 
 * Asessing to what extent the EMT genes are differentially expressed within the dataset
 * Visualize the treatment type clustering among EV (emtpy vector) vs GLI2
 * Applying correction to calculate the expression fold difference between the control and the GLI2 vector containing cells
@@ -9,7 +9,7 @@
 * GLI2: It is a transcription factor that is closely assoicated with basal sub-type switching in Pancreatic ductal adenocarcinoma (PDAC) of pancreas cells <br>
 * EV: Empty vector containing basal cells 
 ----
-# Duration 
+## Duration 
 Time estimated: ~5 hours <br>
 Time took: ~8 hours | Felt Like ~∞
 <br> Date started: 2023-03-10 ; Completed: 2023-03-12
@@ -19,19 +19,19 @@ Time took: ~8 hours | Felt Like ~∞
 * Both upregualted and down regualted genes were found along with strengthening the hypothesis of the main research RNA-seq analysis
 
 # Part 2:  Preliminary ORA
-# Objectives
+## Objectives
 * Creating a model to analyze normalization values from the data
 * Assess fold expression difference among the normalized gene expression values
 * New GSE131222 data retieval from Gene Expression Omnibus (GEO)
 * Observe downregulation and upregulation of the GLI2 vector
 
-# Duration
+## Duration
 Time estimated: ~4 hours <br>
 Time took: ~8 hours
 <br> Date started: 2023-03-12 
 Completed: Around the same time of the assignment due date. 
 
-# Conclusion
+## Conclusion
 * The fold change after Dox treatment is always almost higher than the empty vector (EV)
 * Upregulated genes passing the p-value of 0.0005 is 2434. The stringent p-value allowed to better assess the author's conclusion of EMT genes
 * The pathway analysis results allowed me to verify the main hypothesis of the research paper
