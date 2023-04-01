@@ -1,45 +1,45 @@
 
 # Part 1: Differential Gene Expression Analysis
 ## Objectives 
-* Asessing to what extent the EMT genes are differentially expressed within the dataset
-* Visualize the treatment type clustering among EV (emtpy vector) vs GLI2
+* Assessing to what extent the EMT genes are differentially expressed within the dataset
+* Visualize the treatment type clustering among EV (empty vector) vs GLI2
 * Applying correction to calculate the expression fold difference between the control and the GLI2 vector containing cells
-* Justyfying SPP1 differential expression compared to other genes in the dataset
-----
-* GLI2: It is a transcription factor that is closely assoicated with basal sub-type switching in Pancreatic ductal adenocarcinoma (PDAC) of pancreas cells <br>
+* Justifying SPP1 differential expression compared to other genes in the dataset
+
+* GLI2: It is a transcription factor that is closely associated with basal sub-type switching in Pancreatic ductal adenocarcinoma (PDAC) of pancreas cells <br>
 * EV: Empty vector containing basal cells 
 ----
 ## Duration 
 Time estimated: ~5 hours <br>
 Time took: ~8 hours | Felt Like ~∞
 <br> Date started: 2023-03-10 ; Completed: 2023-03-12
-# Conclusion
+## Conclusion
 * The differential analysis of gene expression was conducted with the model created
 * P-value distribution allowed to strengthen the main conclusion of the paper
-* Both upregualted and down regualted genes were found along with strengthening the hypothesis of the main research RNA-seq analysis
+* Both upregulated and downregulated genes were found along with strengthening the hypothesis of the main research RNA-seq analysis
 
 # Part 2:  Preliminary ORA
 ## Objectives
 * Creating a model to analyze normalization values from the data
 * Assess fold expression difference among the normalized gene expression values
-* New GSE131222 data retieval from Gene Expression Omnibus (GEO)
-* Observe downregulation and upregulation of the GLI2 vector
+* New GSE131222 data retrieval from Gene Expression Omnibus (GEO)
+* Observe the downregulation and upregulation of the GLI2 vector
 
 ## Duration
 Time estimated: ~4 hours <br>
 Time took: ~8 hours
 <br> Date started: 2023-03-12 
-Completed: Around the same time of the assignment due date. 
+Completed: Around the same time as the assignment's due date. 
 
 ## Conclusion
 * The fold change after Dox treatment is always almost higher than the empty vector (EV)
-* Upregulated genes passing the p-value of 0.0005 is 2434. The stringent p-value allowed to better assess the author's conclusion of EMT genes
+* Upregulated genes passing the p-value of 0.0005 is 2434. The stringent p-value allowed a better assess the author's conclusion of EMT genes
 * The pathway analysis results allowed me to verify the main hypothesis of the research paper
 * The Oncogenes (EMT) were detected
 
 
 ## Notes
-I have had technical difficulties. I have reported these to my TA of PhD candidate Andrew Duncan at the Moses Lab.
+I have had technical difficulties. I have reported these to my TA
 
 # References
 1) Adams, Christina R, Htet Htwe Htwe, Timothy Marsh, Aprilgate L Wang, Megan L Montoya, Lakshmipriya Subbaraj, Aaron D Tward, Nabeel Bardeesy, and Rushika M Perera. 2019. “Transcriptional Control of Subtype Switching Ensures Adaptation and Growth of Pancreatic Cancer.” Elife 8: e45313.
