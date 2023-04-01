@@ -1,7 +1,7 @@
 # Part 1: Non-thresholded Gene set Enrichment Analysis
 ----
 
-# Objectives
+## Objectives
 * To analyze C2 Reactom Geneset published 2023 by using Non-threholded gene enrichment analysis
 * Doing pre-ranked analysis on the geneset containing different species reaction pathways
 * Summarizing gene enrichment results, defining key genes from the Reactome geneset, underlying the validity of the pre-ranked geneset from the analysis
@@ -13,37 +13,37 @@ Jaccard Similarity Coefficient: it is a similarity or difference between two dat
 
 Cytoscape: it is an open-source program that allows to visualize enriched gene map by using different apps, parameters as well as different analysis such as post-analysis by using different genesets.
 
-# Duration
+## Duration
 Date started: 25 March 2023
 Data finished: 28 March 2023
 
 Time estimated: ~4 hours| Time took: ~5 hours 
 
-# Steps Taken
+## Steps Taken
 * Downloaded the geneset
 * Analyzed the geneset
 * Used GSEA for preranked gene enrichment analysis
 * Compared gene enrichment results to the thresholded gene enrichment results
 * Used stringent search parameters to detect genes from different reactome genesets including pathways from different species.
-# Conclusion
+## Conclusion
 
 The enrichment results outlines the gene pathways along with genesets associated with those pathways to be similar to those I observed in my threhsolded gene enrichment analysis by using GProfile.
 
 # Part 2: Visualize your Gene set Enrichment Analysis in Cytoscape
 ----
 
-# Objectives
+## Objectives
 * Visualize the geneset by using the GSEA enrichment map visualiztion tool.
 * Getting accustomed to using the GSEA and Cytoscape integrating enrichment map tools with pathway analysis tools
 * Using Genemania to further enrich the pathway analysis.
 
-# Duration
+## Duration
 Date started: 25 March 2023
 Data finished: March 28 2023
 
 Time estimated: ~5 hours| Time took: ~8 hours 
 
-# Steps Taken
+## Steps Taken
 
 * Used Cytoscape for gene enrichment visualization 
 * Analyzed Reactome data and investigated reaction image
@@ -56,7 +56,7 @@ I have concluded with the finding  that there is a strong viral effect that corr
 # Part 3: Signature Geneset analysis: Drug Bank p53
 ----
 
-# Objectives
+## Objectives
 * Post analyze the geneset and understand if there is any association beteen the viral genes and p53 (Guardian of genome)
 * Analyze the geneset based on the conclusion the main paper's authors made
 # Duration
@@ -65,16 +65,16 @@ Data finished: March 28 2023
 
 Time estimated: ~3 hours | Time took: ~5 hours 
 
-# Steps Taken
+## Steps Taken
 * Anlyzed and decided on p53 geneset from Bader's lab geneset results of 1 March 2023
 * Analyzed gene enrichment data to see if there is interaction between p53 and viral genes
 * Analyzed the Reactome database along with GeneMania to see if the viral oncogenic genes are associated with one another
 
-# Conclusion
+## Conclusion
 
 The guardian of genome shows strog relationships both physically and in terms of pathway. This concludes the authors's conclusion of underestiamted viral effect and ssialic acid effect. Physicaly interaction is more prevalent than the other types of interactions such as pathway. 
 
-# Reference 
+## Reference 
 1) Adams, Christina R, Htet Htwe Htwe, Timothy Marsh, Aprilgate L Wang, Megan L Montoya, Lakshmipriya Subbaraj, Aaron D Tward, Nabeel Bardeesy, and Rushika M Perera. 2019. “Transcriptional Control of Subtype Switching Ensures Adaptation and Growth of Pancreatic Cancer.” Elife 
 8: e45313.
 
