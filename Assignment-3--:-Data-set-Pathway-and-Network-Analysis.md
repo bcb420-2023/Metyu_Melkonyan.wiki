@@ -6,10 +6,18 @@
 * Doing pre-ranked analysis on the geneset containing different species reaction pathways
 * Summarizing gene enrichment results, defining key genes from the Reactome geneset, underlying the validity of the pre-ranked geneset from the analysis
 * Comparing thresholded analysis from Assignment 2 to the nonthresholded analysis in the Assignment 3
+
+GSEA: Computational method that allows previously defined genes show statistical significance in terms of over expression or downexpression. Which indicates phenotype assocaited with the trait. GSEA uses statistical approaches to come up with the highest enriched gene pathways assocaited with either geneset along with pre-ranked gene list or  geneset per se. 
+
+Jaccard Similarity Coefficient: it is a similarity or difference between two datasets of shared and distinct features. The Jaccard similarity coefficient defines  how similar two geneset are. The similarity coefficient index is set from 0-1 in a way to set up the cut off.
+
+Cytoscape: it is an open-source program that allows to visualize enriched gene map by using different apps, parameters as well as different analysis such as post-analysis by using different genesets.
+
 # Duration
 Date started: 25 March 2023
 Data finished: 28 March 2023
-Time took: ~5 hours 
+
+Time estimated: ~4 hours| Time took: ~5 hours 
 
 # Steps Taken
 * Downloaded the geneset
@@ -19,7 +27,7 @@ Time took: ~5 hours
 * Used stringent search parameters to detect genes from different reactome genesets including pathways from different species.
 # Conclusion
 
-The enrichment results outlines 
+The enrichment results outlines the gene pathways along with genesets associated with those pathways to be similar to those I observed in my threhsolded gene enrichment analysis by using GProfile.
 
 # Part 2: Visualize your Gene set Enrichment Analysis in Cytoscape
 ----
@@ -32,7 +40,8 @@ The enrichment results outlines
 # Duration
 Date started: 25 March 2023
 Data finished: March 28 2023
-Time took: ~8 hours 
+
+Time estimated: ~5 hours| Time took: ~8 hours 
 
 # Steps Taken
 
@@ -53,8 +62,8 @@ I have concluded with the finding  that there is a strong viral effect that corr
 # Duration
 Date started: 26 March 2023
 Data finished: March 28 2023
-Time took: ~3 hours 
 
+Time estimated: ~3 hours | Time took: ~5 hours 
 
 # Steps Taken
 * Anlyzed and decided on p53 geneset from Bader's lab geneset results of 1 March 2023
