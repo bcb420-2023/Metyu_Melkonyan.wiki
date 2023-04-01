@@ -2,16 +2,16 @@
 ----
 
 ## Objectives
-* To analyze C2 Reactom Geneset published 2023 by using Non-threholded gene enrichment analysis
-* Doing pre-ranked analysis on the geneset containing different species reaction pathways
+* To analyze C2 Reactom Geneset published 2023 by using Non-thresholded gene enrichment analysis
+* Doing pre-ranked analysis on the geneset containing different species' reaction pathways
 * Summarizing gene enrichment results, defining key genes from the Reactome geneset, underlying the validity of the pre-ranked geneset from the analysis
-* Comparing thresholded analysis from Assignment 2 to the nonthresholded analysis in the Assignment 3
+* Comparing thresholded analysis from Assignment 2 to the non-thresholded analysis in Assignment 3
 
-GSEA: Computational method that allows previously defined genes show statistical significance in terms of over expression or downexpression. Which indicates phenotype assocaited with the trait. GSEA uses statistical approaches to come up with the highest enriched gene pathways assocaited with either geneset along with pre-ranked gene list or  geneset per se. 
+GSEA: Computational method that allows previously defined genes to show statistical significance in terms of over-expression or down-expression. Which indicates the phenotype associated with the trait. GSEA uses statistical approaches to come up with the highest enriched gene pathways associated with either geneset along with the pre-ranked gene list or geneset per se. 
 
-Jaccard Similarity Coefficient: it is a similarity or difference between two datasets of shared and distinct features. The Jaccard similarity coefficient defines  how similar two geneset are. The similarity coefficient index is set from 0-1 in a way to set up the cut off.
+Jaccard Similarity Coefficient: it is a similarity or difference between two datasets of shared and distinct features. The Jaccard similarity coefficient defines how similar two geneset are. The similarity coefficient index is set from 0-1 in a way to set up the cut-off.
 
-Cytoscape: it is an open-source program that allows to visualize enriched gene map by using different apps, parameters as well as different analysis such as post-analysis by using different genesets.
+Cytoscape: it is an open-source program that allows visualization of enriched gene maps by using different apps, and parameters as well as different analyses such as post-analysis by using different genesets.
 
 ## Duration
 Date started: 25 March 2023
@@ -22,18 +22,18 @@ Time estimated: ~4 hours| Time took: ~5 hours
 ## Steps Taken
 * Downloaded the geneset
 * Analyzed the geneset
-* Used GSEA for preranked gene enrichment analysis
+* Used GSEA for pre-ranked gene enrichment analysis
 * Compared gene enrichment results to the thresholded gene enrichment results
-* Used stringent search parameters to detect genes from different reactome genesets including pathways from different species.
+* Used stringent search parameters to detect genes from different Reactome genesets including pathways from different species.
 ## Conclusion
 
-The enrichment results outlines the gene pathways along with genesets associated with those pathways to be similar to those I observed in my threhsolded gene enrichment analysis by using GProfile.
+The enrichment results outline the gene pathways along with genesets associated with those pathways to be similar to those I observed in my thresholded gene enrichment analysis by using GProfile.
 
 # Part 2: Visualize your Gene set Enrichment Analysis in Cytoscape
 ----
 
 ## Objectives
-* Visualize the geneset by using the GSEA enrichment map visualiztion tool.
+* Visualize the geneset by using the GSEA enrichment map visualization tool.
 * Getting accustomed to using the GSEA and Cytoscape integrating enrichment map tools with pathway analysis tools
 * Using Genemania to further enrich the pathway analysis.
 
@@ -48,18 +48,18 @@ Time estimated: ~5 hours| Time took: ~8 hours
 * Used Cytoscape for gene enrichment visualization 
 * Analyzed Reactome data and investigated reaction image
 * Annotated genes by using Reactome and GeneMania geneset Bader lab genesets
-* Analyzed nodes & edges ,visualizing publication ready figure
+* Analyzed nodes & edges , visualizing publication ready figure
 # Conclusion
 
-I have concluded with the finding  that there is a strong viral effect that corrleates to what the main paper authors proved that thencancerous genes are involved in mainly apoptosis and reactive oxygen species(ROS) including. There is also viral oncgenic gene clustering. Most of the oncogenic genes are not associating with one another via different pathways.
+I have concluded with the finding that there is a strong viral effect that correlates to what the main paper authors proved that the cancerous genes are involved in mainly apoptosis and reactive oxygen species(ROS) including. There is also viral oncogenic gene clustering. Most of the oncogenic genes are not associating with one another via different pathways.
 
 # Part 3: Signature Geneset analysis: Drug Bank p53
 ----
 ## Objectives
-* Post analyze the geneset and understand if there is any association beteen the viral genes and p53 (Guardian of genome)
+* Post analyzes the geneset and understand if there is any association between the viral genes and p53 (Guardian of the genome)
 * Analyze the geneset based on the conclusion the main paper's authors made
 
-DrugBank: Drugbank contains a lot of different datasets of genes, transcription factors or different enhancers that are assocaited with disease given responsible genes in the datasets. I chose p53 dataset to strengthen my previous hypothesis of cancerous viral genes are responsible for the pancreas cancer apoptosis. My analysis concluded that there is indeed relationship between viral cancer genes and p53 assocaited cancer pathways. 
+DrugBank: Drugbank contains a lot of different datasets of genes, transcription factors or different enhancers that are associated with disease-given responsible genes in the datasets. I chose the p53 dataset to strengthen my previous hypothesis of cancerous viral genes are responsible for pancreas cancer apoptosis. My analysis concluded that there is indeed a relationship between viral cancer genes and p53 associated cancer pathways. 
 
 # Duration
 Date started: 26 March 2023
@@ -68,13 +68,13 @@ Data finished: March 28 2023
 Time estimated: ~3 hours | Time took: ~5 hours 
 
 ## Steps Taken
-* Anlyzed and decided on p53 geneset from Bader's lab geneset results of 1 March 2023
-* Analyzed gene enrichment data to see if there is interaction between p53 and viral genes
+* Analyzed and decided on p53 geneset from Bader's lab geneset results of 1 March 2023
+* Analyzed gene enrichment data to see if there is the interaction between p53 and viral genes
 * Analyzed the Reactome database along with GeneMania to see if the viral oncogenic genes are associated with one another
 
 ## Conclusion
 
-The guardian of genome shows strog relationships both physically and in terms of pathway. This concludes the authors's conclusion of underestiamted viral effect and ssialic acid effect. Physicaly interaction is more prevalent than the other types of interactions such as pathway. There is still research requried in this field to further elaborate the sub-type switching genes's relationship with viruses such as HIV-1 and Epstein-Barr Virus. 
+The guardian of the genome shows strong relationships both physically and in terms of the pathway. This concludes the authors' conclusion of the underestimated viral effect and sialic acid effect. Physical interaction is more prevalent than other types of interactions such as pathways. There is still research required in this field to further elaborate the sub-type switching genes' relationship with viruses such as HIV-1 and Epstein-Barr Virus. 
 
 ## Reference 
 1) Adams, Christina R, Htet Htwe Htwe, Timothy Marsh, Aprilgate L Wang, Megan L Montoya, Lakshmipriya Subbaraj, Aaron D Tward, Nabeel Bardeesy, and Rushika M Perera. 2019. “Transcriptional Control of Subtype Switching Ensures Adaptation and Growth of Pancreatic Cancer.” Elife 
