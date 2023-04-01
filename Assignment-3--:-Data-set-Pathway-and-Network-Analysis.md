@@ -27,7 +27,7 @@ Time estimated: ~4 hours| Time took: ~5 hours
 * Used stringent search parameters to detect genes from different Reactome genesets including pathways from different species.
 ## Conclusion
 
-The enrichment results outline the gene pathways along with genesets associated with those pathways to be similar to those I observed in my thresholded gene enrichment analysis by using GProfile.
+The enrichment results outline the gene pathways along with genesets associated with those pathways to be similar to those I observed in my thresholded gene enrichment analysis by using g:Profile.
 
 # Part 2: Visualize your Gene set Enrichment Analysis in Cytoscape
 ----
