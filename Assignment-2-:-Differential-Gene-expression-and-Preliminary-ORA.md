@@ -11,7 +11,7 @@
 ----
 ## Duration 
 Time estimated: ~5 hours <br>
-Time took: ~8 hours | Felt Like ~∞
+Time took: ~8 hours 
 <br> Date started: 2023-03-10 ; Completed: 2023-03-12
 ## Conclusion
 * The differential analysis of gene expression was conducted with the model created
@@ -24,6 +24,7 @@ Time took: ~8 hours | Felt Like ~∞
 * Assess fold expression difference among the normalized gene expression values
 * New GSE131222 data retrieval from Gene Expression Omnibus (GEO)
 * Observe the downregulation and upregulation of the GLI2 vector
+* Analyze both upregulated and downregulated results
 
 ## Duration
 Time estimated: ~4 hours <br>
@@ -36,10 +37,16 @@ Completed: Around the same time as the assignment's due date.
 * Upregulated genes passing the p-value of 0.0005 is 2434. The stringent p-value allowed a better assess the author's conclusion of EMT genes
 * The pathway analysis results allowed me to verify the main hypothesis of the research paper
 * The Oncogenes (EMT) were detected
+* The upregualted genesa re found to be around 1000 genes whereas the downregulated genes are found to be around 700
+
+## Interpretation
+
+The non-EMT vs EMT genes were detected, they will be later compared to the non-thresholded analysis results. P-value assessments resulted and gave me stringent values. I was able make my analysis more stringent, but  I wanted to stick with my assignment to  make it more dependable.
+The Fuurther analysis will show if the authors' hypothesis is correct. I found their hypothesis to be correct and dependable as most of the upregualted gene pathways are related to apoptosis and canerous gene activity. As opposed to downregualted gene pathways are neutral and harmless cellualr activity related.
 
 
 ## Notes
-I have had technical difficulties. I have reported these to my TA
+I have had technical difficulties. I have reported these to my TA. The technical difficulty was due to my low RAM usage as well as my program has crashed a couple of times. I suspect the g:Profile packgae has high RAM usage
 
 # References
 1) Adams, Christina R, Htet Htwe Htwe, Timothy Marsh, Aprilgate L Wang, Megan L Montoya, Lakshmipriya Subbaraj, Aaron D Tward, Nabeel Bardeesy, and Rushika M Perera. 2019. “Transcriptional Control of Subtype Switching Ensures Adaptation and Growth of Pancreatic Cancer.” Elife 8: e45313.
