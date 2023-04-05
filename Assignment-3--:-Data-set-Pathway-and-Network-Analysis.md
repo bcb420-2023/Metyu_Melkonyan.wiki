@@ -76,6 +76,7 @@ Time estimated: ~3 hours | Time took: ~5 hours
 
 The guardian of the genome shows strong relationships both physically and in terms of the pathway. This concludes the authors' conclusion of the underestimated viral effect and sialic acid effect. Physical interaction is more prevalent than other types of interactions such as pathways. There is still research required in this field to further elaborate the sub-type switching genes' relationship with viruses such as HIV-1 and Epstein-Barr Virus. 
 
+
 ## Reference 
 1) Adams, Christina R, Htet Htwe Htwe, Timothy Marsh, Aprilgate L Wang, Megan L Montoya, Lakshmipriya Subbaraj, Aaron D Tward, Nabeel Bardeesy, and Rushika M Perera. 2019. “Transcriptional Control of Subtype Switching Ensures Adaptation and Growth of Pancreatic Cancer.” Elife 
 8: e45313.
