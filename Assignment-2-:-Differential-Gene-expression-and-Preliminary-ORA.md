@@ -1,5 +1,10 @@
 
 # Part 1: Differential Gene Expression Analysis
+## Introduction
+By cleaning and validating our dataset accuracy, I am ready to go further analyze and normalize my dataset of Transcriptional control of subtype switching ensures adaptation and growth of pancreatic cancer published on May 16, 2019. The dataset contains a lot of genes invovled in pancreas cancer (1) The replicated and null values were elominated from the dataset. This resultedin a clear and concise analysis in the further parts. By using different analyziz methods I was able to understand the importance of data cleaning and choosing the right data for this assignment. The HUGO symbol validation allowed to strengthen and provide high quality data in terms of reproducibility of further analysis such as normalization and divergence of gene expression checking.
+
+The next couple of analysis starting from part 1 and part 2 will be composed of series of analysis, visualizations to see how variable the genes associate with the pancreas cancer are expressed. The expression level of the geneset varies depending on the how well the analysis is done and how well the data is preserved.
+
 ## Objectives 
 * Assessing to what extent the EMT genes are differentially expressed within the dataset
 * Visualize the treatment type clustering among EV (empty vector) vs GLI2
