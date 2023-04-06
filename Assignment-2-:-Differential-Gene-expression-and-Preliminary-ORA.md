@@ -52,7 +52,7 @@ The duration and completion dates of the analysis are also provided to give cont
 
 
 ## Notes
-I have had technical difficulties. I have reported these to my TA. The technical difficulty was due to my low RAM usage as well as my program has crashed a couple of times. I suspect the g:Profile packgae has high RAM usage
+I have had technical difficulties. I have reported these to my TA. The technical difficulty was due to my low RAM usage as well as my program has crashed a couple of times. I suspect the g:Profile packgae has high RAM usage. Please check insight to see the realt problema nd the slution respective to each problems I encountered !
 
 # References
 1) Adams, Christina R, Htet Htwe Htwe, Timothy Marsh, Aprilgate L Wang, Megan L Montoya, Lakshmipriya Subbaraj, Aaron D Tward, Nabeel Bardeesy, and Rushika M Perera. 2019. “Transcriptional Control of Subtype Switching Ensures Adaptation and Growth of Pancreatic Cancer.” Elife 8: e45313.
