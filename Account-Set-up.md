@@ -3,10 +3,17 @@
 <br> The guide allowed me to understand the RMarkdown basics, Docker basics and get more familiarize myself with the virtual machine platforms. 
 <br> Docker's importance is significant in this course.
 
+## Progress
+1. The Docker tutorial videos were finished. 
+2. Docker was installed (Problem Occured, please see Insight of the Journal!)
+3. Powershell command line queries are complete, now it's time to run this container on Docker
+4. RAM usage is adjusted on the PC
+5. The container is running, the account is set, time to write the first code !
+
 ## Objective
 1. Learning more abour writing in Markdown
 2. Downloading Docker and installing into my both PC and my M1 Macbook
-3. Creating a new iamge from BCB420 container
+3. Creating a new image from BCB420 container
 4. Install Docker from [https://www.docker.com/products/docker-desktop/](https://www.docker.com/products/docker-desktop/)
 5. Get familiarize with both bash and Powershell command line queries
 ## Duration
