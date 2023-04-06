@@ -46,6 +46,34 @@ Time took: ~8 hours
 
 **Figure 3. The g:Profiler thresholded analysis:** The upregualted and downregualted genes are above the threshold. The analysis is composed both downregulated and the upregualted genesets.
 
+## The hard coded g:Profile analysis
+```
+# GLI2_emt gene analysis and non-emt gene analysis
+# Upregulated as a table. The GO:BP,REAC and WP sources were used.
+Upregulated_genes <- read.table(file=file.path(getwd(),"data" ,"GLI2_emt_Genes.txt"),header = TRUE, stringsAsFactors = FALSE, check.names = FALSE)
+Upregulated_genes <- Upregulated_genes[4:nrow(Upregulated_genes),]
+Upregulated_Gprofiler_validated <- gprofiler2::gost(query = Upregulated_genes, 
+                                  organism = "hsapiens", 
+                                  exclude_iea = TRUE,
+                                  sources = c("GO:BP", "REAC", "WP"),
+                                  correction_method = "fdr",
+                                  ordered_quer = FALSE,
+                                  )
+```
+
+```
+# Similarly downregualted as a table,correction method FDR is used to find the strignency and validate the data accuracy. 
+# Exact database source was used as in the upregulated
+Downregulated_genes <- read.table(file=file.path(getwd(),"data" ,"GLI2_non_emtgenes.txt"),header = TRUE, stringsAsFactors = FALSE, check.names = FALSE)
+Downregulated_genes <- Downregulated_genes[13:nrow(Downregulated_genes),]
+Downregulated_Gprofiler_validated <- gprofiler2::gost(query = Downregulated_genes,
+                                  organism = "hsapiens", 
+                                  exclude_iea = TRUE,
+                                  correction_method = "fdr",
+                                  ordered_quer = FALSE,
+                                  source = c("GO:BP", "REAC", "WP"))
+```
+
 ## Duration
 Time estimated: ~4 hours <br>
 Time took: ~8 hours
