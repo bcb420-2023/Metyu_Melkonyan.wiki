@@ -20,7 +20,20 @@ Estimated time : ~ 1  hour | Time taken ~ 1.5 hours
 2. Image was built with  `docker build -t homework1 .`
 3. Ran the container with `docker run -e PASSWORD=secretroom -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image`
 4. Created R Notebook on the local Rstudio server
+5. composed script
+``docker run -e PASSWORD=changeit --rm \
+  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2022``
+#### Docker Script
+```
+# Building image from course base image
+FROM risserlin/bcb420-base-image:latest
 
+# Packages required for the analysis
+
+RUN R -e "BiocManager::install(c('DESeq2', 'pheatmap'))"
+
+```
 ## Conclusion
 * I got more familiarized with using different package types of Docker such as arm64
 * Homework allowed me to build an image and run it as a container. 
@@ -29,9 +42,12 @@ Estimated time : ~ 1  hour | Time taken ~ 1.5 hours
 * I have successfully downloaded the Docker image of BCB420
 * Docker image was wrapped with a container successfully
 * The script in the docker file allowed to download of the required packages of DESeq2.
+
+<img width="852" alt="Screenshot 2023-04-06 at 2 06 06 PM" src="https://user-images.githubusercontent.com/99001444/230459927-abf726c7-2c9b-4044-b51a-0faedeb653eb.png">
+
 ### Notes
 * I had problems loading my repo to GitHub that's why I had to pass the deadline. Sorry for the inconvenience.
-* The GitHub Desktop application did not allow me to push my original code to the repository.
+* The GitHub Desktop application did not allow me to push my original code to the repository. Please see the insight!!
 
 # Homework Assignment (Journal entry) - Annotation sources: OncoKB
 ## Objectives 
@@ -66,7 +82,9 @@ OncoKB annotations are available through the website. The format of the data inc
 
 6. What identifiers are associated with these annotations?
 
-OcoKB uses HGNC symbols as gene names. It uses ENSEMBL ID, ENSEMBL Genome Browser location, NCBI gene number and  RefSeq accession number.
+OcoKB uses HGNC symbols as gene names like BRCA2, TP53, and CFTR. Also, it uses ENSEMBL ID, ENSEMBL Genome Browser location, NCBI gene number and  RefSeq accession number.
+
+<img width="1177" alt="Screenshot 2023-04-06 at 2 07 31 PM" src="https://user-images.githubusercontent.com/99001444/230460240-f6ba73c9-c601-40a7-b133-9accfe39bcb6.png">
 
 
 # Homework Assignment (Journal entry) - g:Profiler
@@ -104,6 +122,8 @@ Estimated time: ~ 1 hour | Time taken: 1.5 hours
 
 6. Bonus: The top gene returned for this comparison is TFEC (Ensembl gene id: ENSG00000105967). Is it found annotated in any of the pathways returned by g: Profiler for our query? What terms is it associated with it g: Profiler?
 
+![newplot](https://user-images.githubusercontent.com/99001444/230460600-04b1dac1-0825-44e5-be67-95d3a9a55c21.png)
+
 
 # Homework Assignment (Journal entry) - GSEA
 
@@ -118,6 +138,23 @@ Estimated time: ~ 1 hour | Time taken: 1.5 hours
 Estimated time: 1.5 | Time Taken: ~ 2 hours
 <br> Date started: 2023-03-17 
 <br> Completed: 2023-03-19
+
+
+### Summary
+
+<img width="603" alt="226462297-4b31c8f5-33b5-4b19-b65f-82d272fa433f" src="https://user-images.githubusercontent.com/99001444/230461378-d77b784f-5023-4b13-b04a-3fbf3538ac5e.png">
+
+
+**Summary of the analysis  until Assignment2**
+
+<img width="602" alt="226463133-33da103b-c725-430f-83ea-863299c2394c" src="https://user-images.githubusercontent.com/99001444/230461774-2fae8e2d-b539-4592-a002-f533e13f09c4.png">
+
+
+**Thresholded vs non-thresholded analysis**
+
+<img width="1058" alt="GSEA" src="https://user-images.githubusercontent.com/99001444/230461575-aaacbc03-cc26-4290-b423-b3b5f1172c65.png">
+
+**GSEA enrichment analysis:** The analysis contains 1000 permutations and 200 max as well as 15 minimum size genesets. These parameters are for the stringency.
 
 ## Questions
 1. Explain the reasons for using each of the above parameters.
