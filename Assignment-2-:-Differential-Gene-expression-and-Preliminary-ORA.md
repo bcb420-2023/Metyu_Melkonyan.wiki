@@ -14,6 +14,13 @@ The next couple of analysis starting from part 1 and part 2 will be composed of 
 * GLI2: It is a transcription factor that is closely associated with basal sub-type switching in Pancreatic ductal adenocarcinoma (PDAC) of pancreas cells <br>
 * EV: Empty vector containing basal cells 
 ----
+
+
+<img width="734" alt="Screenshot 2023-04-06 at 1 20 43 PM" src="https://user-images.githubusercontent.com/99001444/230452318-dd6c185d-4e3f-46a8-a5a2-463ee3d2914c.png">
+
+
+**Figure 1. The EdgeR package Heatmap:** The heatmap allowed for better assessment of gnee expression of inddividual treatment and clustered  genesets
+
 ## Duration 
 Time estimated: ~5 hours <br>
 Time took: ~8 hours 
@@ -23,6 +30,10 @@ Time took: ~8 hours
 * P-value distribution allowed to strengthen the main conclusion of the paper
 * Both upregulated and downregulated genes were found along with strengthening the hypothesis of the main research RNA-seq analysis
 
+![image](https://user-images.githubusercontent.com/99001444/230452792-c3d4af98-2260-4074-adcf-95f2c36a63a7.png)
+
+**Figure 2.The MA plot as required:** The model consists of one class. Unfortunately, the MA plot is not as much in detail as it should be. However given our gene SPN1 is in the specified red zone p-value portion !
+
 # Part 2:  Preliminary ORA
 ## Objectives
 * Creating a model to analyze normalization values from the data
@@ -30,6 +41,10 @@ Time took: ~8 hours
 * New GSE131222 data retrieval from Gene Expression Omnibus (GEO)
 * Observe the downregulation and upregulation of the GLI2 vector
 * Analyze both upregulated and downregulated results
+
+![newplot](https://user-images.githubusercontent.com/99001444/230453312-775851ca-40d9-49e3-b2db-7ef892444975.png)
+
+**Figure 3. The g:Profiler thresholded analysis:** The upregualted and downregualted genes are above the threshold. The analysis is composed both downregulated and the upregualted genesets.
 
 ## Duration
 Time estimated: ~4 hours <br>
