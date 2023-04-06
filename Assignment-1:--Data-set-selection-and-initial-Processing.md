@@ -2,6 +2,9 @@
 ## Objective
 * To find RNA expreression dataset for the part 1 of Assignment 1
 * To get familiarize with the RNA expression dataset
+* Explore the dataset to see non-redundant genes and many more genes that can be assocaited with other cancer types
+* Do further research on pancreas cancer
+* Do further research on RNA-seq and other methods to quantify the gene expression of gene sets
 ## Duration
 Time estimated : 2 hours
 <br> Time took: 3 hours
@@ -25,8 +28,8 @@ Bulk RNASeq:
 ## Conclusion
 * The template code was structured based on the query search
 * The potential data set for GSE164730 is used  and found
-
-
+* I got more familiarize with RNA-seq procedure as well as the methods 
+* Other research in Pancreas cancer and different cancer's is promising.
 
 <br>
 The expression dataset is retrieved from GEO metadatabase. The following portion until the data processing is only for expression data finding
@@ -87,6 +90,10 @@ result_query <- DBI::dbGetQuery(con,sql)
 ## Objective
 * To clean the gene expression dataset of [GSE131222](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131222)
 * To normalize the expression values
+* Analyze the normalization values 
+* Validate if the normalization values make sense
+* Further match tne nromalization values with the results that you obtain from the final concluding analysis (Does it make sense!)
+
 ## Duration
 Time Estimated 3 hours Time taken: 5 hours
 <br> Date started: 2023-02-08
@@ -95,19 +102,25 @@ Completed: 2023-02-12
 * Different data sets were cleaned 
 * Replicated gene expression rows were elimianted
 * Normalized used to see the difference between unreplicated and replicated values.
-# Part 3 Interpretation  of The Expression data
+* The normalization values make sense, due to it's consensus with the expected analysis result (Next part validates it !)
+
+# Part 3 Interpretation  of The Expression Data
 ## Objectives
 * To interpret data and have an understanding of what the actual case study is conducting
 * Use HUGO symbols provided by the dataset to sort and map the indentifiers
 * Prevent any inconsistencies within data that can be generated via HUGO symbol covnersion
 * Find the difference between normalized and the converted data
+* Analyze the HUGO symbols if they make sense, and if they correlate with the previous symbols
+
 ## Duration
 Time estimate 4 hours Time Taken: 8 hours
 <br> Completed: around the same time of the submission
+<br> Start date: Unknown (Please time yourself next time!)
 ## Conclusion
 * The data has been mapped with the correct identifier with normalized values
 * Normalized and clean data has been visualzied using different plots
 * The divergence and variance have been shown and calculated
+* Importantly!! (Attention) The HUGO symbols are validated by matching the HUGO symbol data, this allowed me to both validate the identity of the HUGO symbols that I have at the end. This is important !
 
 ## References
 Adams, C. R., Htwe, H. H., Marsh, T., Wang, A. L., Montoya, M. L., Subbaraj, L., Tward, A. D., Bardeesy, N., & Perera, R. M. (2019). Transcriptional control of subtype switching ensures adaptation and growth of pancreatic cancer. ELife, 8. https://doi.org/10.7554/elife.45313
