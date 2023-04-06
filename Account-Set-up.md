@@ -27,6 +27,10 @@ Time Taken ~ 1 hour and 30 minutes
 6. Localhost:8787 navigate on the web browser. Rstudio credentials entered and a newRscript was saved on the home directory on the server
 7. Documented my progress on Github Wiki
 
+## Next Steps
+* Understanding how to knit documents on the RMarkdown
+* Markdown basics for both further assignments as well as for the GitHub BCB420 Course Journal
+
 ## Conclusion
 1. I was able to install Docker on both my laptop and my PC
 2. Rstudio server is working on PC but not M1 Macbook
