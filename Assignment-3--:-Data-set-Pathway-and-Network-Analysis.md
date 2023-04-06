@@ -25,6 +25,12 @@ Time estimated: ~4 hours| Time took: ~5 hours
 * Used GSEA for pre-ranked gene enrichment analysis
 * Compared gene enrichment results to the thresholded gene enrichment results
 * Used stringent search parameters to detect genes from different Reactome genesets including pathways from different species.
+
+![image](https://user-images.githubusercontent.com/99001444/230457424-33375c78-ef04-462d-ad63-1a07e5c9335d.png)
+
+**Figure 1 GSEA running on Pre-ranked Gene List Panel:** I used no collapse to remap gene symbols to avoid confusion. 200 max gene size and 15 min gene size to have more stringent values. I used 1000 permutations that allowed for a shorter running time.
+
+
 ## Conclusion
 
 The enrichment results outline the gene pathways along with genesets associated with those pathways to be similar to those I observed in my thresholded gene enrichment analysis by using g:Profile.
@@ -49,9 +55,16 @@ Time estimated: ~5 hours| Time took: ~8 hours
 * Analyzed Reactome data and investigated reaction image
 * Annotated genes by using Reactome and GeneMania geneset Bader lab genesets
 * Analyzed nodes & edges , visualizing publication ready figure
+
+
+![image](https://user-images.githubusercontent.com/99001444/230457602-207ae7d1-cabb-4178-a49f-d69b124dacef.png)
+
+**Figure 2 Preliminary Cytoscape Pathway Enrichment Visualization:** Both apoptotic and viral gene set are separated from each other. Mesenchymal apoptotic gene sets are apparent. Both upregulated (Red) and downregulated (Blue) gene sets are observed. This includes the whole enrichment map.
+
+
 # Conclusion
 
-I have concluded with the finding that there is a strong viral effect that correlates to what the main paper authors proved that the cancerous genes are involved in mainly apoptosis and reactive oxygen species(ROS) including. There is also viral oncogenic gene clustering. Most of the oncogenic genes are not associating with one another via different pathways.
+I have concluded with the finding that there is a strong viral effect that correlates to what the main paper authors proved that the cancerous genes are involved in mainly apoptosis and reactive oxygen species(ROS) including. There is also viral oncogenic gene clustering. Most of the oncogenic genes are not associating with one another via different pathways. The visualization allowed me to better understand the interaction between these viral pathways and find out their interaction between cancer and viral gene sets. Furthermore, the analyisis on part 3 is conclusive. This enrichment map analysis paves a path for the signature geneset analysis to further nail down into cancer.
 
 # Part 3: Signature Geneset analysis: Drug Bank p53
 ----
@@ -60,6 +73,10 @@ I have concluded with the finding that there is a strong viral effect that corre
 * Analyze the geneset based on the conclusion the main paper's authors made
 
 DrugBank: Drugbank contains a lot of different datasets of genes, transcription factors or different enhancers that are associated with disease-given responsible genes in the datasets. I chose the p53 dataset to strengthen my previous hypothesis of cancerous viral genes are responsible for pancreas cancer apoptosis. My analysis concluded that there is indeed a relationship between viral cancer genes and p53 associated cancer pathways. 
+
+![image](https://user-images.githubusercontent.com/99001444/230457812-c556aa58-f79a-4b39-bfd3-00479406a177.png)
+
+**Figure 3 Signature gene set p53 against all gene sets enriched:** Post analysis coefficient of 0.25 Mann-Whitney cut-off (Two-sided) was used. Post-analysis results also show that p63 is mainly involved in reactive oxygen species (ROS) metabolism. ROS are known to be tumor growth promoters which then cause EMT in different human tissues as well as trigger cancer of different type. Portion of the previous figure was cropped, due to complications in the figure. The strong interaction with edges is apparent.
 
 ## Duration
 Date started: 26 March 2023
@@ -74,7 +91,7 @@ Time estimated: ~3 hours | Time took: ~5 hours
 
 ## Conclusion
 
-The guardian of the genome shows strong relationships both physically and in terms of the pathway. This concludes the authors' conclusion of the underestimated viral effect and sialic acid effect. Physical interaction is more prevalent than other types of interactions such as pathways. There is still research required in this field to further elaborate the sub-type switching genes' relationship with viruses such as HIV-1 and Epstein-Barr Virus. 
+The guardian of the genome shows strong relationships both physically and in terms of the pathway. This concludes the authors' conclusion of the underestimated viral effect and sialic acid effect. Physical interaction is more prevalent than other types of interactions such as pathways. There is still research required in this field to further elaborate the sub-type switching genes' relationship with viruses such as HIV-1 and Epstein-Barr Virus. This report is conclusive because I specifically look at both sialic acid effect, virus effect and their interaction between the guardin of genome (p53) Furth research should adress the underestimated virus effect on both liver and pancreas cancer types. It is important to find out the malignant effect of both HIV and Epstein Bar Virus on sub-type switching in pancreas cancer.
 
 
 ## Reference 
