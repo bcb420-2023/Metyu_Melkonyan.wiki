@@ -1,5 +1,7 @@
 # Account Set up Due 13 Jan Friday 1pm
 <br> Account was set up and the [guide](https://bcb420-2023.github.io/General_course_prep/journal.html)  was followed
+<br> The guide allowed me to understand the RMarkdown basics, Docker basics and get more familiarize myself with the virtual machine platforms. 
+<br> Docker's importance is significant in this course.
 
 ## Objective
 1. Learning more abour writing in Markdown
@@ -36,6 +38,8 @@ Time Taken ~ 1 hour and 30 minutes
 2. Rstudio server is working on PC but not M1 Macbook
 3. I created a container and run it with BCB420 files generated
 4. Using both powershell and Docker console problem solved
+5. I got more familiarize with how to use Docker, how to create containers as well as basic Docker syntax
+6. I further studies virtual machine platforms and other software that is assocaited with the Docker: Kubernetes !
 
 ## Reference
 * [https://hub.docker.com/repository/docker/risserlin/bcb420-base-image](https://hub.docker.com/repository/docker/risserlin/bcb420-base-image)
